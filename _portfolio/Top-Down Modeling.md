@@ -31,7 +31,8 @@ o	The probe shifts over time and when Ellie applies pressure.
 •	Model at least two custom holder components in context. Use the arm scan, probe models, or shared sketches to drive their geometry. In a hybrid design, you can model the other components separately.
 o	Tape looks makeshift. Ellie joked about having to tell patients that she knew what she was doing. The holder should look professional.
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH286ddQT78850c0d8a408db1211465ff366?mode=embed" width="1024" height="768" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+## CAD Model
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf90a6767a3114a26a?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 ![PFF concept](/assets/img/TDM/Design_one.png)
 ![PFF concept](/assets/img/probe_holder_concept.png)
