@@ -22,7 +22,7 @@ permalink: /portfolio/Top-Down-Modeling/
 
 Task Specifications: 
 •	Must fit both probe sizes.
-o	Please see the following Fusion folder: CHBE 4200 -> Fall 2026 -> Ultrasound-Project-Shared.
+
 •	The probe should sit close to Ellie’s palm. Ellie has significant wrist mobility. One degree of freedom may help the probe follow the patient’s arm.
 •	Chemically compatible with germicidal wipes.
 •	Use a material and finish suitable for the intended skin contact. If you use Tough 1500 Resin, follow the manufacturer’s post-processing instructions for the version you print.
@@ -30,6 +30,12 @@ o	Please see the following Fusion folder: CHBE 4200 -> Fall 2026 -> Ultrasound-P
 o	The probe shifts over time and when Ellie applies pressure.
 •	Model at least two custom holder components in context. Use the arm scan, probe models, or shared sketches to drive their geometry. In a hybrid design, you can model the other components separately.
 o	Tape looks makeshift. Ellie joked about having to tell patients that she knew what she was doing. The holder should look professional.
+## Design Process
+The design consisted of 3 components: the two nylon printed custom components, and the silicone wrist band. The purpose of using nylon was for the easy printing without using too much support material. The material is rigid in order to keep the probe in place. 
+
+## Off-the-shelf Parts:
+22mm silicone band for wrist
+https://www.amazon.com/dp/B07DF64JWJ?lv=shuf&sts=1&_encoding=UTF8&social_share=cm_sw_r_cp_ud_dp_ENEKA8VXM9H7PP97V68F&channelId=751&ref_=cm_sw_r_cp_ud_dp_ENEKA8VXM9H7PP97V68F&plpRedirect=mhFallback&th=1&psc=1
 
 ## CAD Model
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf90a6767a3114a26a?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
