@@ -2,8 +2,8 @@
 title: "Top-Down Modeling"
 excerpt: "Using a Top Down modeling approach to design and 3d print a probe holder for an ER Nurse to use while inserting an IV"
 header:
-  image: /assets/img/PFF/Holder.png
-  teaser: /assets/img/PFF/Holder.png
+  image: /assets/img/TDM/design_v3.png
+  teaser: /assets/img/TDM/design_v3.png
 
 gallery:
   - url: /assets/img/TDM.jpeg
@@ -18,19 +18,19 @@ permalink: /portfolio/Top-Down-Modeling/
 ---
 ## Introduction 
 
-
+This project involved creating a model on fusion utilizing the hybrid part design, also known as top-down modeling. This allows for multiple bodies and parts to be created and modified while also allowing them to work as an assembly by jointing them wherever necessary. For this model, it had to be a component that could keep a ultrasound probe rigid to an amputated hand with the following constraints:
 Task Specifications: 
-•	Must fit both probe sizes.
-
+•	Must fit both ultrasound probe sizes.
 •	The probe should sit close to Ellie’s palm. Ellie has significant wrist mobility. One degree of freedom may help the probe follow the patient’s arm.
 •	Chemically compatible with germicidal wipes.
 •	Use a material and finish suitable for the intended skin contact. If you use Tough 1500 Resin, follow the manufacturer’s post-processing instructions for the version you print.
-•	The probe holder needs to improve on Ellie’s current solution. Ellie uses tape, which has two problems.
+•	The probe holder needs to improve on Ellie’s current solution.
 o	The probe shifts over time and when Ellie applies pressure.
 •	Model at least two custom holder components in context. Use the arm scan, probe models, or shared sketches to drive their geometry. In a hybrid design, you can model the other components separately.
 o	Tape looks makeshift. Ellie joked about having to tell patients that she knew what she was doing. The holder should look professional.
 ## Design Process
-The design consisted of 3 components: the two nylon printed custom components, and the silicone wrist band. The purpose of using nylon was for the easy printing without using too much support material. The material is rigid in order to keep the probe in place. 
+The design consisted of 3 components: the two nylon printed custom components, and the silicone wrist band. The purpose of using nylon was for the easy printing without using too much support material. The material is rigid in order to keep the probe in place. the nylon parts have an end that can insert itself into the silicone wristband. The purpose of this is to keep it attached to the wristband while also being easy to insert and disassemble to clean. 
+Not conjoining the parts was necessary because only having one body would make it inconvenient to clean and to put on. 
 
 ## Off-the-shelf Parts:
 22mm silicone band for wrist
