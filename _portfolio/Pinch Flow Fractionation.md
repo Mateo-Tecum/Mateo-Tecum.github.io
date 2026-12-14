@@ -18,6 +18,7 @@ gallery:
 permalink: /portfolio/Pinch Flow Fractionation/
 ---
 ## Introduction 
+![device](/assets/img/PFF/Mr.Matt_mold.png)
 Pinch flow Fractionation utilizes laminar flow of a buffer solution from one inlet and a solution containing two different sized particles from another inlet to intersect in a pinched segment.
 The pinched segment results in the particle sizes to sinter with respect to their diameter size (for spheres). This sintering combined with the pinched segment is later introduced into a broadened
 section to increase the distance of the particles that was created from their sintering from the pinched segment.
@@ -71,21 +72,19 @@ To scale up or modify the size of the particles going through the μfluidic devi
 <!-- will update once I have a picture of setup -->
 ![Resin mold](/assets/img/PFF/resin_mold.jpeg) 
 ![Picture of Plasma treating process](/assets/img/PFF/Plasma-Treating-Image.jpg)
-![Picture of casted device](/assets/img/PFF/PFF_example.png)
- 
+![Picture of casted device](/assets/img/PFF/Setup_ufluidic.png)
+![device](/assets/img/PFF/Mr.Matt_mold.png)
+![device2](/assets/img/PFF/Resin_2_Mr_Matt.png)
+![device3](/assets/img/PFF/ufluidic_setup.png)
+![device4](/assets/img/PFF/Emily_water.png)
+
 μfluidic VPP Project
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
-<!--
-I will uncomment when video of demo is recorded, also I forgot to take a picture of my resin mold, which is why that is not up, apolgoies 
-o Embedded YouTube video of the device working. 
 <video width="100%" controls playsinline>
   <source
-    src="/assets/videos/Device_Demo_ePFF.mp4"
+    src="/assets/videos/Mr.Matt.mp4"
     type="video/mp4">
   Your browser does not support video playback.
 </video>
-The best submissions will organize their webpage with headings, use short paragraphs (3-4 
-sentences), and embed images where they are mentioned to break up text. 
--->
