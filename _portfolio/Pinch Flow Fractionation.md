@@ -81,9 +81,7 @@ To scale up or modify the size of the particles going through the μfluidic devi
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 
-<video width="100%" controls playsinline>
-  <source
-    src="/assets/videos/Mr.Matt.mp4"
-    type="video/mp4">
+<video width="100%" controls playsinline preload="metadata">
+  <source src="/assets/video/Mr.Matt.mp4" type="video/mp4">
   Your browser does not support video playback.
 </video>
