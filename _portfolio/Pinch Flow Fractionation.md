@@ -68,8 +68,6 @@ To scale up or modify the size of the particles going through the μfluidic devi
 ## Multimedia 
 ![Dimensions of ePFF model](/assets/img/PFF/DimensionsPFF.png)
 
-![Testing setup](/assets/img/PFF/IPAwashing.jpeg)
-<!-- will update once I have a picture of setup -->
 ![Resin mold](/assets/img/PFF/resin_mold.jpeg) 
 ![Picture of Plasma treating process](/assets/img/PFF/Plasma-Treating-Image.jpg)
 ![Picture of casted device](/assets/img/PFF/Setup_ufluidic.png)
@@ -81,6 +79,7 @@ To scale up or modify the size of the particles going through the μfluidic devi
 μfluidic VPP Project
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
 
 <video width="100%" controls playsinline>
   <source
