@@ -16,6 +16,7 @@ gallery:
     alt: "truck device iteration 2"
 
 permalink: /portfolio/Skateboard Truck/
+
 ---
 
 # Generative Design – Skateboard Truck
