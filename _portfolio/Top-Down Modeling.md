@@ -112,6 +112,10 @@ The plaster model also does not fully represent the movement or deformation of E
 
 If I had more time, I would further refine the strap configuration, improve the distribution of pressure across the hand, and investigate a smoother and more easily disinfected strap material. I would also evaluate whether incorporating a controlled degree of freedom would improve the ability to position the ultrasound probe while maintaining its stability.
 
+After Ellie demo day: After testing the prototype in person with Ellie, she did not appreciate the restriction in her wrist and believed the nylon straps to be hard to clean. Overall, this design would not be ideal for her needs as it needs to be easy to use as well as easy to remove and clean. As stated before I would improve this configuration by not have the lofted shell of her wrist and hand on her hand. Additionally I think the orientation of the probes was not what Ellie wanted ultimately, and so other models were a lot better for her. I think I would simply redesign my model and create a third version that relies more on a band(like an Apple Watch band **sadly mine was stolen in Madrid when i was with Tyler dove in spain** ) and incorporate magnets, and have the probe stick outwards. On the project itself, I really enjoyed making something that would impact someone's life, however I agree that one demo day made it difficult to come up with one good model for Ellie. I still very much enjoyed this project, as I was able to explore my CAD skills (sorry for using the 3d sketch, and splines).
+
+**I did not remember to take a photo of Ellie using my device, I apologize, I was really focused on hearing what she had to say and trying to make my device work
+
 ## CAD Model
 
 The embedded Fusion 360 model below shows the original design.
