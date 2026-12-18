@@ -17,6 +17,8 @@ gallery:
 permalink: /portfolio/Top-Down-Modeling/
 ---
 
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfd0a612fc7ac3007a?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
 ## Introduction
 
 The purpose of this project was to design and manufacture a custom ultrasound probe holder for Ellie, an ER nurse with a partial hand amputation. Ellie currently uses tape to attach an ultrasound probe to her hand when locating a patient's vein for IV insertion. The problem with tape is that the probe can shift over time or when pressure is applied. It also looks makeshift in a clinical setting. The goal was to create a more professional and reusable holder while maintaining Ellie's existing wrist mobility.
@@ -115,4 +117,6 @@ If I had more time, I would further refine the strap configuration, improve the 
 The embedded Fusion 360 model below shows the original design.
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf90a6767a3114a26a?mode=embed" width="100%" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>Material choice for skin contact and wipe compatibility
--->>
+
+Version 2:
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfd0a612fc7ac3007a?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
