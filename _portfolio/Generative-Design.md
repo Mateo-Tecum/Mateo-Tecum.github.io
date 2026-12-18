@@ -17,35 +17,57 @@ gallery:
 
 permalink: /portfolio/Skateboard-Truck/
 ---
+---
+title: "Generative Design"
+excerpt: "Lightweight electric skateboard truck hanger with an integrated motor mount designed to reduce mass without compromising structural integrity."
+
+header:
+  image: /assets/img/truck/hangar_assembly_render.jpg
+  teaser: /assets/img/truck/hangar_assembly_render.jpg
+
+gallery:
+  - url: /assets/img/truck/hangar_assembly_render.jpg
+    image_path: /assets/img/truck/hangar_assembly_render.jpg
+    alt: "Generative design skateboard assembly"
+
+  - url: /assets/img/truck/more/Three_model_iterations.png
+    image_path: /assets/img/truck/more/Three_model_iterations.png
+    alt: "Three physical prototype iterations"
+
+permalink: /portfolio/Skateboard-Truck/
+---
 
 # Generative Design – Skateboard Truck
 
 ## Project Overview
 
 The objective of this project was to design a lightweight electric skateboard truck hanger with an integrated motor mount using generative design in Autodesk Fusion 360.
-By combining the hanger and motor mount into a single component, the design reduces the number of individual components while maintaining the required functionality
-of the skateboard.
 
-Two materials, AlSi10Mg aluminum and 17-4 PH stainless steel, were investigated to determine how material properties influence
-the resulting geometry, mass, and structural performance.
+By combining the hanger and motor mount into a single component, the design reduces the number of individual components while maintaining the required functionality of the skateboard.
+
+Two materials, AlSi10Mg aluminum and 17-4 PH stainless steel, were investigated to determine how material properties influence the resulting geometry, mass, and structural performance.
 
 ## Generative Design Setup
 
-The original skateboard assembly was used to establish preserve and obstacle geometries. The axle ends, pivot cup interface, 
-motor mount, and kingpin region were considered when defining the design space. Obstacle geometry reserved space 
-for the surrounding components and prevented material from occupying regions required for assembly.
+The original skateboard assembly was used to establish the preserve and obstacle geometries. The axle ends, pivot cup interface, motor mounting holes, and kingpin region were considered when defining the design space.
 
-The objective was to minimize mass while maintaining a minimum factor of safety of 2. An unrestricted manufacturing method was 
-selected to allow the software to explore complex geometries without conventional manufacturing limitations.
+Obstacle geometry was used to prevent material from occupying regions required for the bearings, motor, belt, pulley system, and surrounding components.
 
-![Generative design setup](/assets/images/truck/setup.png)
+The objective was to minimize mass while maintaining a minimum factor of safety of 2. An unrestricted manufacturing method was selected to allow the software to explore complex geometries without conventional manufacturing limitations.
 
-## Applied Loads
+![Obstacle geometry](/assets/img/truck/obstacle_geometry.png)
 
-The loads were selected to represent the forces experienced by the skateboard during normal operation, including rider weight,
-turning, braking, and impacts from uneven surfaces.
+*Preserve and obstacle geometry used to define the generative design space.*
+
+![Additional design documentation](/assets/img/truck/Untitled%2016.png)
+
+## Applied Loads and Constraints
+
+The loads were selected to represent the forces experienced by the skateboard during operation, including rider weight, turning, braking, motor torque, and impacts from uneven surfaces.
 
 The preliminary load estimates assumed a combined rider and skateboard mass of 80 kg.
+
+The prescribed structural constraints for the study were fixed supports at the pivot interface and kingpin/bushing support region. The axle ends and motor mounting plate were intended to remain free to respond to their respective applied loads.
 
 | Load | Magnitude | Location | Rationale |
 |---|---:|---|---|
@@ -57,27 +79,17 @@ The preliminary load estimates assumed a combined rider and skateboard mass of 8
 
 ## Generative Design Results
 
-![Generative design setup](/assets/images/truck/setup.png)
-![Generative design setup](/assets/images/truck/setup.png)
-![Generative design setup](/assets/images/truck/setup.png)
-![Generative design setup](/assets/images/truck/setup.png)
-
 ### AlSi10Mg Aluminum
 
-The aluminum generative design study converged after 29 iterations. The resulting geometry consisted of interconnected structural 
-members that transferred loads between the axle ends, motor mount, and supporting interfaces.
+The aluminum generative design study converged after 29 iterations. The resulting geometry consisted of interconnected structural members that transferred loads between the axle ends, motor mount, and supporting interfaces.
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed"
-  width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  
-  frameborder="0"></iframe>
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed" width="100%" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
 ### 17-4 PH Stainless Steel
 
 A second material was investigated to compare the effects of strength, stiffness, and density on the optimized geometry.
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed"
-  width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
-
+<!-- Insert the separate Fusion 360 embed link for the stainless steel outcome here. -->
 
 ### Comparison of Materials
 
@@ -85,25 +97,43 @@ A second material was investigated to compare the effects of strength, stiffness
 |---|---:|---:|
 | Mass (g) | 189 | TBD |
 | Volume (mm³) | 70,659.552 | TBD |
-| Maximum von Mises Stress (MPa) | 20.755 |  |
-| Minimum Factor of Safety | 11.563 |  |
-| Maximum Displacement (mm) | 0.109 |  |
+| Maximum von Mises Stress (MPa) | 20.755 | TBD |
+| Minimum Factor of Safety | 11.563 | TBD |
+| Maximum Displacement (mm) | 0.109 | TBD |
 
 The aluminum outcome exceeded the required minimum factor of safety of 2 under the simulated loading conditions.
 
 ## Final Assembly
 
-![Completed skateboard assembly](/assets/images/truck/render.png)
+![Completed skateboard assembly](/assets/img/truck/hangar_assembly_render.jpg)
 
-*Figure 1. Rendering of the electric skateboard assembly with the generatively designed hanger and integrated motor mount.*
+*Rendering of the electric skateboard assembly with the generatively designed hanger and integrated motor mount.*
+
+![Individual hanger](/assets/img/truck/loose_hangar.png)
+
+*Individual skateboard hanger with integrated motor mount.*
 
 ## Manufacturing and Physical Prototyping
 
-The original project called for nylon selective laser sintering (SLS). However, due to the project deadline, I manufactured the
-prototypes using PLA and fused filament fabrication (FFF).
+Multiple physical prototypes were produced to evaluate the geometry, manufacturability, and assembly of the generatively designed hanger.
 
-The aluminum-outcome model was exported as an STL file and sliced using Bambu Studio for a Bambu Lab A2L printer. Automatic tree 
-supports were used because of the complex geometry and unsupported regions produced by generative design.
+Although the original assignment called for polymer selective laser sintering (PSLS), PLA prototypes were also manufactured using fused filament fabrication (FFF) to accommodate the project deadline and evaluate the design.
+
+### Print Preparation
+
+The complex geometry produced by generative design required additional support structures when manufactured using FFF. The model was sliced and evaluated to determine an appropriate printing orientation and support configuration.
+
+![Support material](/assets/img/truck/support_material.png)
+
+*Support structures used to manufacture the hanger.*
+
+![Printing configuration](/assets/img/truck/printing_conservative.png)
+
+*Print preparation and conservative printing configuration.*
+
+![A2L printer](/assets/img/truck/a2l_printer.png)
+
+*A2L printer used during physical prototyping.*
 
 | Printing Parameter | Setting |
 |---|---|
@@ -113,99 +143,99 @@ supports were used because of the complex geometry and unsupported regions produ
 | Nozzle Temperature | 220°C |
 | Bed Temperature | 55°C |
 | Infill | 15% |
-| Supports | Automatic tree supports |
-| Estimated Printing Time | 4 hours 10 minutes |
+| Supports | Automatic supports |
 
-The printed prototypes were intended for geometric and assembly validation rather than structural or load bearing applications.
+### A2L PLA Prototype
 
-![Printed truck hanger](/assets/images/truck/hanger.jpg)
+![A2L PLA prototype](/assets/img/truck/hangar_pla_a2l.png)
 
-*Figure 2. PLA prototype of the generatively designed skateboard truck hanger.*
+![A2L PLA prototype alternative view](/assets/img/truck/hangar_pla_a2l_2.png)
 
-![Installed truck hanger](/assets/images/truck/hanger.jpg)
+*PLA prototype manufactured using the A2L printer.*
 
-*Figure 3. Generatively designed hanger installed onto the skateboard assembly.*
+### Digital Fabrication Lab PLA Prototype
+
+![DFAB PLA prototype](/assets/img/truck/hangar_pla_dfab.png)
+
+![DFAB PLA prototype alternative view](/assets/img/truck/hangar_pla_dfab_2.png)
+
+*Additional PLA prototype manufactured in the Digital Fabrication Lab.*
+
+### Prototype Failure
+
+![Broken PLA prototype](/assets/img/truck/more/PLA_a2l_broken.png)
+
+*Failure of one of the A2L PLA prototypes.*
+
+The failure of the PLA prototype highlights the limitations of using FFF-printed PLA for a component originally optimized using metallic material properties. The physical prototypes were intended to evaluate fit and assembly rather than validate the structural performance of the proposed metal component.
+
+The cause of failure would require further investigation, including an evaluation of print orientation, layer adhesion, geometry, and applied forces.
+
+### PSLS Prototype
+
+![PSLS model](/assets/img/truck/more/pSLS%20model.png)
+
+*PSLS prototype of the generatively designed skateboard hanger.*
+
+Unlike FFF, PSLS uses the surrounding powder to support the geometry throughout the manufacturing process. This eliminates the need for separate support structures and makes it particularly useful for manufacturing the complex geometry produced by generative design.
+
+### Comparison of Physical Prototypes
+
+![Three model iterations](/assets/img/truck/more/Three_model_iterations.png)
+
+*Comparison of the three physical prototype iterations.*
+
+Producing multiple prototypes allowed me to evaluate differences in manufacturing quality, geometry, and assembly accessibility.
+
+## Physical Assembly and Testing
+
+The physical skateboard assembly was evaluated to determine whether the generatively designed hanger could accommodate the motor, wheels, and drivetrain components.
+
+### Motor Mount
+
+![Physical motor mount](/assets/img/truck/more/Motor_mount_irl.png)
+
+*Physical motor mounting interface.*
+
+The integrated motor mount must provide sufficient clearance for the motor shaft, mounting bolts, and tools required during assembly.
+
+### Pulley and Belt System
+
+![Physical pulley assembly](/assets/img/truck/more/Pulley_irl.png)
+
+*Pulley and drivetrain assembly.*
+
+Clearance between the hanger, motor pulley, and belt is necessary to prevent interference during rotation.
+
+### Wheel Assembly
+
+![Physical wheel assembly](/assets/img/truck/more/Wheel_irl.png)
+
+*Wheel and axle assembly of the skateboard truck.*
+
+The geometry of the axle ends must accommodate the wheel bearings while maintaining sufficient clearance between the wheels and the hanger.
 
 ### Turning Motion
 
-![Truck turning](/assets/images/truck/t.gif)
+The turning motion was recorded to evaluate the clearance around the pivot and kingpin regions.
 
-*Figure 4. Demonstration of the turning motion and evaluation of clearance around the kingpin and pivot.*
+<video width="100%" controls playsinline>
+  <source src="/assets/img/truck/more/turning.MOV" type="video/quicktime">
+  Your browser does not support video playback.
+</video>
+
+[View turning demonstration](/assets/img/truck/more/turning.MOV)
 
 ### Drivetrain Motion
 
-![Drivetrain rotation](/assets/images/truck/d.gif)
+The rotation of the pulley and drivetrain was recorded to evaluate the clearance between the motor system and the generatively designed hanger.
 
-*Figure 5. Rotation of the motor pulley, timing belt, and wheels to evaluate drivetrain clearance.*
+<video width="100%" controls playsinline>
+  <source src="/assets/img/truck/more/Pulley_moving.MOV" type="video/quicktime">
+  Your browser does not support video playback.
+</video>
 
-## Discussion
+[View pulley rotation demonstration](/assets/img/truck/more/Pulley_moving.MOV)
 
-### Powder Bed Fusion and Generative Design
-
-Generative design and powder bed fusion complement each other because generative design determines where material is needed to 
-support loads, while powder bed fusion allows these complex geometries to be manufactured. Traditional manufacturing methods often 
-limit the geometry of a component because of tool accessibility, machining operations, and assembly requirements.
-Additive manufacturing allows engineers to create organic structures, internal features, and integrated components that would otherwise
-be difficult to manufacture.
-
-This combination is useful in aerospace, where reducing the weight of individual components can improve the efficiency of an aircraft.
-Reducing the number of components within an assembly can also decrease manufacturing and assembly time while eliminating unnecessary
-fasteners and joints.
-
-An example is the redesign of an Airbus A330 fuel air separator by Airbus Operations, Hexagon, and Nikon SLM. The original
-component consisted of more than 30 individual components that required welding and assembly. Using MSC Apex Generative 
-Design and metal additive manufacturing, the companies consolidated the assembly into a single prototype and reduced its mass 
-from 35 kg to less than 8.8 kg, representing approximately a 75% weight reduction. Although this was a prototype demonstration, 
-it shows how generative design and additive manufacturing can simplify complex aerospace assemblies.
-
-[Source: Hexagon – Airbus A330 Fuel Air Separator](https://hexagon.com/about/news-media/press-releases/2024/hexagon-and-nikon-slm-collaborate)
-
-### Importance of Load Cases
-
-Defining realistic loads is one of the most important aspects of generative design. The software removes or 
-redistributes material based on the loads and constraints provided by the designer. Incorrect loading conditions can 
-therefore produce a geometry that satisfies the simulation requirements but does not perform adequately in its intended application.
-
-For the skateboard truck, the loading framework considered rider weight, motor torque, turning forces, braking forces, and impacts. 
-The rider weight represents the primary vertical load on the axle, while motor torque accounts for the forces transferred through 
-the integrated motor mount. Turning and braking introduce additional forces that may act in different directions. Impacts from 
-uneven pavement can also increase the vertical loading experienced by the truck.
-
-One improvement would be to experimentally measure the acceleration and forces experienced by a skateboard during operation.
-These measurements could provide more accurate loading conditions than estimates based on assumed accelerations. Additionally, 
-the effects of the compressible bushings could be incorporated into a more detailed structural simulation. The current simplified 
-boundary conditions do not fully represent the movement and deformation of the actual assembly.
-
-### Comparison of Aluminum and Stainless Steel
-
-AlSi10Mg aluminum is an attractive material for this application because of its relatively low density and favorable 
-strength-to-weight ratio. The aluminum outcome had a mass of 189 g, a maximum von Mises stress of 20.755 MPa, and a 
-maximum displacement of 0.109 mm. Its minimum factor of safety was approximately 11.56, which exceeded the required value of 2.
-
-The relatively high factor of safety suggests that further lightweighting may be possible. However, the accuracy of the 
-loads and constraints would need to be evaluated before removing additional material.
-
-Unlike aluminum, 17-4 PH stainless steel has a higher density but generally provides greater strength and stiffness. These 
-differences can influence the amount of material retained by the generative design algorithm. A stainless steel outcome may
-require less material by volume but still weigh more than an aluminum outcome.
-
-Material selection should therefore consider both structural performance and overall component mass. For a skateboard truck,
-reducing weight is beneficial, but the component must also withstand repeated loading and maintain sufficient stiffness during operation.
-
-### Critique of Generative Design
-
-Generative design is useful because it allows engineers to explore geometries that they may not have considered using conventional
-CAD modeling. Instead of manually determining the placement of structural members, the software distributes material according to 
-the specified loading conditions.
-
-One of the challenges I encountered during this project was determining which regions needed to be preserved and which regions 
-needed to remain free of material. Although the software can generate a structurally efficient geometry, it does not automatically 
-guarantee that the component can be assembled. Bearing clearances, motor mounting accessibility, and the motion required to install 
-the truck must still be considered by the designer.
-
-Another limitation is that the generated results depend heavily on the accuracy of the simulation inputs. Simplified constraints and 
-unrealistic forces can produce misleading results. Manufacturing limitations, fatigue, surface finish, and dimensional tolerances must 
-also be considered before a design can be used in a real application.
-
-I believe generative design is most useful for aerospace and automotive applications, where reducing component mass and 
+The physical assembly and motion demonstrations were used for geometric and clearance evaluation, not structural validation under rider loads.design is most useful for aerospace and automotive applications, where reducing component mass and 
 consolidating assemblies can provide significant benefits.
