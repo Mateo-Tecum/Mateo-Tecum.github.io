@@ -1,4 +1,3 @@
-
 ---
 title: "Generative Design"
 excerpt: "Lightweight electric skateboard truck hanger with an integrated motor mount designed to reduce mass without compromising structural integrity."
