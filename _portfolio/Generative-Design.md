@@ -239,3 +239,26 @@ The rotation of the pulley and drivetrain was recorded to evaluate the clearance
 
 The physical assembly and motion demonstrations were used for geometric and clearance evaluation, not structural validation under rider loads.design is most useful for aerospace and automotive applications, where reducing component mass and 
 consolidating assemblies can provide significant benefits.
+
+## Discussion
+
+### Powder Bed Fusion and Generative Design
+
+One of the main advantages of combining generative design with powder bed fusion is that the geometry is not as limited by traditional manufacturing methods. A conventional skateboard hanger is generally designed around casting or machining, which limits the shapes that can be manufactured. Generative design allows material to be distributed based on the loads applied to the component rather than starting with a predetermined shape.
+
+For this project, integrating the motor mount into the hanger also eliminated the need to manufacture and attach a separate mounting component. Instead of optimizing the hanger and motor mount individually, both components could be optimized as a single structure.
+
+This has applications in aerospace because reducing the weight of components can improve aircraft efficiency. Reducing the number of components in an assembly can also reduce the number of fasteners, manufacturing operations, and potential failure points.
+
+One example I found was the redesign of an Airbus A330 fuel air separator by Airbus Operations, Hexagon, and Nikon SLM. The original design consisted of more than 30 individual components that required welding and assembly. Using generative design and additive manufacturing, the assembly was consolidated into a single prototype, reducing its mass from approximately 35 kg to less than 8.8 kg. This represents around a 75% reduction in mass.
+
+Although the skateboard hanger is a much smaller application, the idea is similar. Both designs attempt to reduce weight while combining components that would otherwise be manufactured separately.
+
+[Source: Hexagon – Airbus A330 Fuel Air Separator](https://hexagon.com/about/news-media/press-releases/2024/hexagon-and-nikon-slm-collaborate)
+
+### Importance of Applying Proper Load Cases
+
+Before running the generative design study, I had to consider the different forces that a skateboard experiences during operation. Applying only the weight of the rider would not account for several other loading conditions that the hanger and motor mount experience.
+
+I assumed a combined skateboard and rider mass of 80 kg. Assuming the weight is distributed equally between the four wheels, this results in a vertical force of 196.2 N at each axle end. The motor torque of 8 N·m was provided in the assignment. I also considered lateral forces from turning, longitudinal forces from braking, and increased vertical loading from impacts.
+
