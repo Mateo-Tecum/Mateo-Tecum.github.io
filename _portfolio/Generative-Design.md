@@ -1,22 +1,4 @@
----
-title: "Generative Design"
-excerpt: "Lightweight electric skateboard truck hanger with an integrated motor mount designed to reduce mass without compromising structural integrity."
 
-header:
-  image: /assets/img/PFF/B.png
-  teaser: /assets/img/PFF/B.png
-
-gallery:
-  - url: /assets/img/PFF.jpeg
-    image_path: /assets/img/r.jpeg
-    alt: "Generative Design"
-
-  - url: /assets/img/PFF.png
-    image_path: /assets/img/P.png
-    alt: "Skateboard truck iteration 2"
-
-permalink: /portfolio/Skateboard-Truck/
----
 ---
 title: "Generative Design"
 excerpt: "Lightweight electric skateboard truck hanger with an integrated motor mount designed to reduce mass without compromising structural integrity."
@@ -83,25 +65,28 @@ The prescribed structural constraints for the study were fixed supports at the p
 
 The aluminum generative design study converged after 29 iterations. The resulting geometry consisted of interconnected structural members that transferred loads between the axle ends, motor mount, and supporting interfaces.
 
-<iframe src="[https://vanderbilt643.autodesk360.com/g/shares/SH0b002QT4f665d759cfc894ad98739f5ae5]" width="100%" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc894ad98739f5ae5?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 ### 17-4 PH Stainless Steel
 
 A second material was investigated to compare the effects of strength, stiffness, and density on the optimized geometry.
 
-<iframe src="[https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed](https://vanderbilt643.autodesk360.com/g/shares/SH0b002QT4f665d759cf45b271f894fbf0f2)" width="100%" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc894ad98739f5ae5?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 ### Comparison of Materials
 
 | Parameter | AlSi10Mg Aluminum | 17-4 PH Stainless Steel |
 |---|---:|---:|
-| Mass (g) | 189 | TBD |
-| Volume (mm³) | 70,659.552 | TBD |
-| Maximum von Mises Stress (MPa) | 20.755 | TBD |
-| Minimum Factor of Safety | 11.563 | TBD |
-| Maximum Displacement (mm) | 0.109 | TBD |
+| Iterations | 29 | 29 |
+| Mass (g) | 189 | 582 |
+| Volume (mm³) | 70,659.552 | 74,676.515 |
+| Maximum von Mises Stress (MPa) | 20.755 | 20.806 |
+| Minimum Factor of Safety | 11.563 | 28.838 |
+| Maximum Displacement (mm) | 0.109 | 0.040 |
 
-The aluminum outcome exceeded the required minimum factor of safety of 2 under the simulated loading conditions.
+Both outcomes exceeded the required minimum factor of safety of 2. Although the stainless steel outcome provided a higher factor of safety and approximately 63% less displacement, it was more than three times as heavy as the aluminum outcome.
+
+I selected the aluminum outcome for the final assembly because it weighed approximately 67.5% less than the stainless steel outcome while still meeting the structural requirements of the simulation.
 
 ## Final Assembly
 
