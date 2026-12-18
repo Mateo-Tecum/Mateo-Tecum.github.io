@@ -1,7 +1,8 @@
 ---
 title: "Generative Design"
+excerpt: "Lightweight electric skateboard truck hanger with an integrated motor mount designed to reduce mass without compromising structural integrity."
 
-excerpt: "Lightweight electric skateboard truck hanger with motor mount designed with intention to reduce mass without losing structural integrity:
+header:
   image: /assets/img/PFF/B.png
   teaser: /assets/img/PFF/B.png
 
@@ -12,9 +13,9 @@ gallery:
 
   - url: /assets/img/PFF.png
     image_path: /assets/img/P.png
-    alt: "truck device iteration 2"
+    alt: "Skateboard truck iteration 2"
 
-permalink: /portfolio/Skateboard Truck/
+permalink: /portfolio/Skateboard-Truck/
 ---
 
 # Generative Design – Skateboard Truck
