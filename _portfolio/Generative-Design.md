@@ -83,13 +83,13 @@ The prescribed structural constraints for the study were fixed supports at the p
 
 The aluminum generative design study converged after 29 iterations. The resulting geometry consisted of interconnected structural members that transferred loads between the axle ends, motor mount, and supporting interfaces.
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed" width="100%" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+<iframe src="[https://vanderbilt643.autodesk360.com/g/shares/SH0b002QT4f665d759cfc894ad98739f5ae5]" width="100%" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
 ### 17-4 PH Stainless Steel
 
 A second material was investigated to compare the effects of strength, stiffness, and density on the optimized geometry.
 
-<!-- Insert the separate Fusion 360 embed link for the stainless steel outcome here. -->
+<iframe src="[https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa12acc068d3a3b2b?mode=embed](https://vanderbilt643.autodesk360.com/g/shares/SH0b002QT4f665d759cf45b271f894fbf0f2)" width="100%" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
 ### Comparison of Materials
 
