@@ -109,4 +109,4 @@ Hands-on experience with Fused Filament Fabrication (FFF/FDM), resin-based 3D pr
 Outside of engineering, **rock climbing** is one of my biggest interests. I enjoy both indoor and outdoor climbing, particularly the technical problem-solving, physical challenges, and continuous progression involved in the sport.
 
 
-<img src="/assets/img/climbing.jpeg" alt="Outdoor rock climbing" width="350">
+<img src="/assets/img/climbing.jpeg" alt="Outdoor rock climbing" width="350"> <img src="/assets/img/logo2.png" alt="free solo" width="400">
