@@ -1,11 +1,11 @@
 
 I'm a Mechanical Engineering student at **Vanderbilt University**, pursuing a Bachelor of Engineering with an expected graduation date of May 2028. My primary interests are in aerospace engineering, mechanical design, robotics, fluid mechanics, and advanced manufacturing.
 
-I enjoy taking engineering projects from initial concepts through CAD modeling, analytical calculations, simulation, fabrication, programming, and experimental testing. I'm particularly interested in understanding how mechanical systems behave, identifying design limitations, and improving performance through analysis and physical iteration.
+I enjoy taking engineering projects from initial concepts through CAD modeling, analytical calculations, simulation, fabrication, programming, and experimental testing. I'm interested in understanding how mechanical systems behave, identifying design limitations, and improving performance through analysis and physical iteration.
 
 My experience includes mechanical design and fabrication with Vanderbilt Motorsports, biomedical research involving precision microinjection systems, mechatronics projects, microfluidic device development, and computational modeling.
 
-I'm interested in applying these skills to aerospace and defense engineering, particularly in mechanical design, structural analysis, hardware development, and testing.
+I'm interested in applying these skills to aerospace and defense engineering, particularly in hardware development and testing.
 
 <img src="/assets/img/present-research.jpeg" alt="Professional headshot" width="400">
 
@@ -45,7 +45,6 @@ Expected Graduation: May 2028
 ### Vanderbilt Motorsports — Formula SAE
 
 Contributed to mechanical design, chassis fabrication, and component development for Vanderbilt's Formula SAE racing team.
-
 
 ## Certifications & Research Presentations
 
@@ -88,6 +87,7 @@ Contributed to mechanical design, chassis fabrication, and component development
 - **Data Analysis:** Experimental data processing, curve fitting, statistical analysis, and graphical interpretation
 
 <!--
+idk if I should include this or not yet, as I don't really use LTspice like ever
 ### Electronics, Controls & Mechatronics
 
 - Arduino microcontrollers and embedded systems
@@ -109,4 +109,4 @@ Hands-on experience with Fused Filament Fabrication (FFF/FDM), resin-based 3D pr
 Outside of engineering, **rock climbing** is one of my biggest interests. I enjoy both indoor and outdoor climbing, particularly the technical problem-solving, physical challenges, and continuous progression involved in the sport.
 
 
-<img src="/assets/img/climbing.jpeg" alt="Outdoor rock climbing" width="350"> <img src="/assets/img/logo2.png" alt="free solo" width="400">
+<img src="/assets/img/climbing.jpeg" alt="Outdoor rock climbing" width="350"> <img src="/assets/img/logo2.png" alt="free solo" width="300"> <img src="/assets/img/camp.png" alt="free solo" width="300">
